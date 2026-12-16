@@ -1,0 +1,29 @@
+28 arquivos na pasta, 27 conteúdos únicos. Novas imagens preservadas em JPEG; Next Image gera versões responsivas otimizadas. As imagens de ambientação não comprovam eventos empresariais. Mapeamento:
+0025: /photography/celebracoes/andre-0025-musico-em-apresentacao.jpg
+0109: /o-espaco/andre-0109-apresentacao-da-sede.jpg
+0056: /casamentos/andre-0056-noivos-no-campo.jpg
+0057: /casamentos/andre-0057-noiva-com-vestido-no-campo.jpg
+0064: /casamentos/andre-0064-maos-dos-noivos-na-festa.jpg
+0066: /cerimonialistas-ambientacao/andre-0066-mesa-posta-e-arranjos.jpg
+0078: /o-espaco/andre-0078-corredor-da-sede.jpg
+0079: /retiros-e-reunioes-ambientacao/andre-0079-convivencia-ao-redor-do-fogo.jpg
+0080: /o-espaco/andre-0080-lareira-e-sala-de-estar.jpg
+0081: /gastronomia/andre-0081-preparo-de-carnes-na-brasa.jpg
+0082: /o-espaco/andre-0082-varanda-com-mobiliario.jpg
+0083: /photography/celebracoes/andre-0083-festa-ao-ar-livre-iluminada.jpg
+0084: /retiros-e-reunioes-ambientacao/andre-0084-grupo-na-varanda.jpg
+0085: /o-espaco/andre-0085-varanda-iluminada-a-noite.jpg
+0086: /retiros-e-reunioes-ambientacao/andre-0086-conversa-junto-a-fogueira.jpg
+0087: /o-espaco/andre-0087-sala-de-estar-com-folhagens.jpg
+0088: /o-espaco/andre-0088-sala-com-sofas-e-decoracao.jpg
+0089: /o-espaco/andre-0089-sede-com-luminarias.jpg
+0090: /gastronomia/andre-0090-encontro-a-mesa.jpg
+0091: /o-espaco/andre-0091-bar-e-area-de-estar.jpg
+0055: /casamentos/andre-danca.jpg
+0047: /eventos-corporativos-ambientacao/nova-area-convivencia.jpg
+0059: /eventos-corporativos-ambientacao/nova-sede-eventos.jpg
+0067: /eventos-corporativos-ambientacao/novo-encontro-ar-livre.jpg
+0094 (24/11): /casamentos/11-esphera-recepcao-mesas-e-arranjos.webp
+0101 (24/11): /photography/celebracoes/02-esphera-evento-ao-entardecer.webp
+0118 (24/11): /o-espaco/02-esphera-sede-vista-noturna.webp
+0109(1): mesmo arquivo que 0109

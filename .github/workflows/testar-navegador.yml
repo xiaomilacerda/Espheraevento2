@@ -1,0 +1,48 @@
+name: Testar JavaScript no navegador
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Instalar dependências e Chrome para teste
+        run: |
+          npm install --no-audit --no-fund
+          npm install --no-audit --no-fund --no-save playwright-core
+          which google-chrome || which chromium || which chromium-browser
+      - name: Compilar o código desta branch
+        run: npm run build
+      - name: Abrir a aplicação e verificar com Chrome real
+        env:
+          SITE_URL: http://127.0.0.1:4028
+        run: |
+          npm run serve -- -p 4028 > /tmp/esphera-next.log 2>&1 &
+          for i in $(seq 1 45); do
+            if curl -fsS http://127.0.0.1:4028/ > /dev/null; then break; fi
+            sleep 2
+          done
+          curl -fsS http://127.0.0.1:4028/ > /dev/null
+          node scripts/smoke-client.cjs
+      - name: Guardar capturas se houver falhas
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: erros-visuais-esphera
+          path: /tmp/esphera-screenshots/
+          if-no-files-found: ignore
+          retention-days: 3
