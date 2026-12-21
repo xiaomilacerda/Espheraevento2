@@ -978,9 +978,9 @@ const categories = Object.values(PHOTO_CATALOG);
 export const ALL_PHOTOS: GalleryPhoto[] = Array.from({length: Math.max(...categories.map(p => p.length))}, (_, i) => categories.flatMap(p => p[i] ? [p[i]] : [])).flat();
 export const PAGE_COVERS: Record<string, GalleryPhoto> = {
   "casamentos": {
-    "src": "/casamentos/01-esphera-cerimonia-vista-geral.webp",
-    "label": "Cerimônia vista geral",
-    "alt": "Cerimônia vista geral no Esphera Glamping",
+    "src": "/casamentos/05-esphera-casal-no-jardim.webp",
+    "label": "Noiva morena e noivo no jardim",
+    "alt": "Noiva morena de cabelos longos com o noivo no jardim do Esphera Glamping",
     "category": "casamentos"
   },
   "o-espaco": {
