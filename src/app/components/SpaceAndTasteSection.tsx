@@ -32,10 +32,10 @@ export default function SpaceAndTasteSection() {
           <div className="space-body grid-12">
             <Reveal className="space-body__text">
               <p className="t-lead">
-                A sede principal, os jardins, os açudes e as áreas externas oferecem cenários para celebrar, reunir pessoas e criar histórias. A hospedagem nos domos pode prolongar a experiência para além do evento.
+                A sede principal oferece 240 m² de área coberta, com capacidade para até 90 pessoas, conforme a configuração do evento. Jardins, açudes e áreas externas ampliam as possibilidades para celebrar e reunir pessoas em meio à natureza.
               </p>
               <p className="mt-6 max-w-[34rem] opacity-90">
-                <strong className="font-semibold">Mais tempo para viver a experiência.</strong> Os oito domos geodésicos podem complementar sua celebração ou ser aproveitados em uma estadia independente, de acordo com o formato escolhido.
+                <strong className="font-semibold">Mais tempo para viver a experiência.</strong> Os oito domos geodésicos podem complementar sua celebração ou ser aproveitados em uma estadia independente. Para eventos maiores, a equipe avalia o uso das áreas externas e eventuais estruturas complementares.
               </p>
               <Link href="/o-espaco" className="link mt-6">Conhecer o espaço</Link>
             </Reveal>
