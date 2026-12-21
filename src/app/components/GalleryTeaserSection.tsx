@@ -4,7 +4,7 @@ import Photo from '@/components/Photo';
 
 // Quatro registros com proporções diferentes: a composição nasce do formato de cada um.
 const photos = [
-  { src: '/casamentos/04-esphera-outro-casal-cerimonia-oliveiras.webp', alt: 'Casamento ao ar livre entre as oliveiras no Esphera Glamping', label: 'Casamentos', sizes: '(max-width: 767px) 70vw, 33vw', focal: '50% 50%', ratioMobile: 0.7 },
+  { src: '/casamentos/14-esphera-retrato-preto-e-branco.webp', alt: 'Noiva morena sorrindo com o noivo em um retrato de casamento no Esphera Glamping', label: 'Casamentos', sizes: '(max-width: 767px) 70vw, 33vw', focal: '50% 44%', ratioMobile: 0.7 },
   { src: '/gastronomia/andre-0090-encontro-a-mesa.jpg', alt: 'Encontro gastronômico à mesa no Esphera Glamping', label: 'Gastronomia', sizes: '(max-width: 767px) 70vw, 25vw', focal: '50% 50%', ratioMobile: 0.72 },
   { src: '/o-espaco/03-esphera-arquitetura-geodesica-externa.webp', alt: 'Arquitetura geodésica externa no Esphera Glamping', label: 'Arquitetura', sizes: '(max-width: 767px) 100vw, 40vw', focal: '50% 50%', ratioMobile: 0.82 },
   { src: '/o-espaco/andre-0089-sede-com-luminarias.jpg', alt: 'Sede do Esphera Glamping com luminárias e ambiente de eventos', label: 'Ambientes', sizes: '(max-width: 767px) 70vw, 25vw', focal: '44% 50%', ratioMobile: 0.75 },
