@@ -62,9 +62,9 @@ export const PAGE_ART: Record<string, PageArt> = {
   casamentos: {
     layout: 'split',
     ground: 'sand',
-    hero: { src: '/casamentos/11-esphera-casal-no-campo.webp', alt: 'Noivos caminhando de mãos dadas pelo campo em direção a um domo do Esphera Glamping', focal: '50% 78%', focalMobile: '50% 45%' },
+    hero: { src: '/casamentos/12-esphera-saida-da-cerimonia.webp', alt: 'Noiva morena sorrindo e celebrando de mãos dadas com o noivo na saída da cerimônia no Esphera Glamping', focal: '60% 32%', focalMobile: '58% 40%' },
     detail: { src: '/casamentos/09-esphera-cerimonia-entre-flores.webp', alt: 'Cerimônia entre flores no Esphera Glamping', ratio: 0.75 },
-    closing: { src: '/photography/casamento-cerimonia-corredor.webp', alt: 'Casal de noivos caminhando no corredor da cerimônia entre familiares e convidados', focal: '50% 30%', focalMobile: '48% 30%' },
+    closing: { src: '/casamentos/08-esphera-casal-luzes-da-festa.webp', alt: 'Noiva morena e noivo juntos sob iluminação acolhedora de casamento no Esphera Glamping', focal: '52% 26%', focalMobile: '50% 25%' },
   },
   'o-espaco': {
     layout: 'sky',
